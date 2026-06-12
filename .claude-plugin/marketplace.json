@@ -1,0 +1,22 @@
+{
+  "name": "geopandas-consistency",
+  "owner": {
+    "name": "guidogl",
+    "email": "guidogl@gip.ventures"
+  },
+  "metadata": {
+    "description": "Write and review GeoPandas code with CRS discipline \u2014 set_crs vs to_crs, projected units before measuring, vectorized Shapely 2.x ops.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "geopandas-consistency",
+      "description": "Write and review GeoPandas code with CRS discipline \u2014 set_crs vs to_crs, projected units before measuring, vectorized Shapely 2.x ops.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
